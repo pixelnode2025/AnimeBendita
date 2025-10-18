@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      AnimeBendita | Indumentaria, Accesorios y Cosas de Anime y Música
+    </title>
+
+    <meta
+      name="description"
+      content="AnimeBendita: Tu tienda de indumentaria y accesorios de Anime y bandas de Rock/Música. ¡Diseños exclusivos!"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <ul class="nav-list nav-left-grupo">
+          <li class="nav-item"><a href="#" class="nav-link">Productos</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Acerca de</a></li>
+        </ul>
+
+        <a href="index.html" aria-current="page" class="logo-link">
+          <img src="imagenes/logo.png" alt="AnimeBendita Logo" class="logo" />
+          <span class="logo-texto">AnimeBendita</span>
+        </a>
+
+        <div class="nav-right-grupo">
+          <ul class="nav-list nav-links-right">
+            <li class="nav-item"><a href="#" class="nav-link">Contacto</a></li>
+          </ul>
+          <div class="nav-right-actions">
+            <div class="search-container">
+              <form
+                class="search-container"
+                action="/search"
+                method="get"
+                id="search-form"
+              >
+                <input
+                  type="text"
+                  name="q"
+                  class="search-bar"
+                  placeholder="Buscar productos..."
+                />
+                <button type="submit" class="search-icon-button">
+                  <i
+                    class="fas fa-search search-icon"
+                    id="search-button"
+                    aria-label="Buscar"
+                  ></i>
+                </button>
+              </form>
+            </div>
+            <div class="social-icons">
+              <a
+                href="https://www.instagram.com/tuusuario/"
+                target="_blank"
+                class="nav-link social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://wa.me/tunumero"
+                target="_blank"
+                class="nav-link social-icon"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-contenido">
+      <section class="hero-seccion">
+        <img
+          src="imagenes/hero-imagen.jpg"
+          alt="Imagen principal"
+          class="hero-imagen"
+        />
+        <div class="hero-contenido">
+          <h1 class="hero-titulo">AnimeBendita</h1>
+          <p class="hero-subtitulo">
+            Tu estilo, nuestra pasión. Indumentaria de Bandas y Anime que te
+            representa.
+          </p>
+          <a href="#" class="btn btn-primario">¡Ver productos únicos!</a>
+        </div>
+      </section>
+
+      <section class="destacados-seccion" id="destacados">
+        <h2 class="section-titulo">Nuestros Productos Destacados</h2>
+        <div class="card-grid">
+          <article class="feature-card anime">
+            <h3>Remeras de ANIME</h3>
+            <p>
+              Diseños exclusivos de tus series favoritas: shonen, seinen y más.
+            </p>
+            <a href="#" class="btn btn-secundario">Explorar Anime</a>
+          </article>
+          <article class="feature-card musica">
+            <h3>Indumentaria de BANDAS</h3>
+            <p>
+              Rock, Metal y K-Pop. Muestra tu fanatismo con remeras de alta
+              calidad.
+            </p>
+            <a href="#" class="btn btn-secundario">Explorar Música</a>
+          </article>
+          <article class="feature-card accesorios">
+            <h3>ACCESORIOS ÚNICOS</h3>
+            <p>
+              Stickers, llaveros, tazas y más. El detalle perfecto para llevar
+              tu pasión.
+            </p>
+            <a href="#" class="btn btn-secundario">Ver Accesorios</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-seccion">
+        <h2 class="cta-titulo">¿Listo para el siguiente paso?</h2>
+        <a href="#contacto" class="btn btn-primario" target="_blank"
+          >Contactanos por WhatsApp</a
+        >
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-contenido">
+        <p>&copy; 2024 AnimeBendita | Creado por pasión</p>
+        <div class="social-icons">
+          <a
+            href="https://www.instagram.com/tuusuario/"
+            target="_blank"
+            class="nav-link social-icon"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a
+            href="https://wa.me/tunumero"
+            target="_blank"
+            class="nav-link social-icon"
+            ><i class="fab fa-whatsapp"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <script src="animacion.js"></script>
+  </body>
+</html>
